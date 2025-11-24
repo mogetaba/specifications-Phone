@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1762888232 source:/home/linuxlite/Desktop/Road Map Abu-Hadhoud/C++ level 2 /MyLibrary/ProjecrPerfenceIphone/main.cpp
+	<iostream>
+	"LibFunctionsToBuildProjectIphone.h"
+
+1762888192 /home/linuxlite/Desktop/Road Map Abu-Hadhoud/C++ level 2 /MyLibrary/ProjecrPerfenceIphone/LibFunctionsToBuildProjectIphone.h
+	<iostream>
+
